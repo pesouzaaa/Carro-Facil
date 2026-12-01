@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:id="@+id/tvBoasVindas" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/ink" android:textSize="24sp" android:fontFamily="sans-serif-medium"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:text="@string/search_subtitle"
+            android:textColor="@color/muted" android:textSize="15sp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp"
+            android:layout_marginTop="16dp">
+            <TextView style="@style/FormLabel" android:labelFor="@+id/etRetirada" android:text="@string/label_retirada"/>
+            <EditText android:id="@+id/etRetirada" style="@style/FormField" android:hint="@string/date_hint"
+                android:focusable="false" android:cursorVisible="false" android:longClickable="false"/>
+            <TextView style="@style/FormLabel" android:labelFor="@+id/etDevolucao" android:text="@string/label_devolucao"/>
+            <EditText android:id="@+id/etDevolucao" style="@style/FormField" android:hint="@string/date_hint"
+                android:focusable="false" android:cursorVisible="false" android:longClickable="false"/>
+            <TextView style="@style/FormLabel" android:labelFor="@+id/etModelo" android:text="@string/label_modelo"/>
+            <EditText android:id="@+id/etModelo" style="@style/FormField" android:hint="@string/modelo_hint"
+                android:inputType="textCapWords"/>
+            <TextView style="@style/FormLabel" android:text="@string/label_categoria"/>
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:scrollbars="none">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <Button android:id="@+id/chipTodas" style="@style/Chip" android:text="@string/cat_todas"/>
+                    <Button android:id="@+id/chipEconomico" style="@style/Chip" android:text="@string/cat_economico"/>
+                    <Button android:id="@+id/chipSuv" style="@style/Chip" android:text="@string/cat_suv"/>
+                    <Button android:id="@+id/chipLuxo" style="@style/Chip" android:text="@string/cat_luxo"/>
+                </LinearLayout>
+            </HorizontalScrollView>
+            <Button android:id="@+id/btnPesquisar" style="@style/PrimaryButton" android:text="@string/btn_pesquisar"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tvAviso" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textColor="@color/muted" android:textSize="14sp"/>
+        <LinearLayout android:id="@+id/llResultados" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginTop="12dp"/>
+        <Button android:id="@+id/btnSair" style="@style/LinkButton" android:text="@string/btn_sair"/>
+    </LinearLayout>
+</ScrollView>

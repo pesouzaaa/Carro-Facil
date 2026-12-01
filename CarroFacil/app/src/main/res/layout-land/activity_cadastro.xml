@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/background" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="28dp" android:focusableInTouchMode="true" >
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginBottom="24dp">
+            <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_carrofacil" android:contentDescription="@null"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="@string/app_name" android:textColor="@color/navy" android:textSize="24sp" android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/register_title" android:textColor="@color/ink" android:textSize="28sp" android:fontFamily="sans-serif-medium"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="10dp" android:text="@string/register_subtitle" android:textColor="@color/muted" android:textSize="15sp"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etNome" android:text="@string/name"/>
+        <EditText android:id="@+id/etNome" style="@style/FormField" android:hint="@string/name_hint" android:inputType="textPersonName|textCapWords" android:autofillHints="name"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etCpf" android:text="@string/cpf"/>
+        <EditText android:id="@+id/etCpf" style="@style/FormField" android:hint="@string/cpf_hint" android:inputType="number" android:maxLength="11"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etTelefone" android:text="@string/phone"/>
+        <EditText android:id="@+id/etTelefone" style="@style/FormField" android:hint="@string/phone_hint" android:inputType="phone" android:autofillHints="phone"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etEmail" android:text="@string/email"/>
+        <EditText android:id="@+id/etEmail" style="@style/FormField" android:hint="@string/email_hint" android:inputType="textEmailAddress" android:autofillHints="emailAddress"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etSenha" android:text="@string/password"/>
+        <EditText android:id="@+id/etSenha" style="@style/FormField" android:hint="@string/new_password_hint" android:inputType="textPassword" android:autofillHints="newPassword"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etConfirmarSenha" android:text="@string/confirm_password"/>
+        <EditText android:id="@+id/etConfirmarSenha" style="@style/FormField" android:hint="@string/confirm_password_hint" android:inputType="textPassword" android:autofillHints="newPassword"/>
+        <Button android:id="@+id/btnCriarConta" style="@style/PrimaryButton" android:text="@string/register"/>
+        <Button android:id="@+id/btnVoltar" style="@style/LinkButton" android:text="@string/back_login"/>
+    </LinearLayout>
+</ScrollView>

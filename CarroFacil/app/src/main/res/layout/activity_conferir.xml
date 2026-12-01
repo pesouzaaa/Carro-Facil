@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/conferir_title" android:textColor="@color/ink" android:textSize="24sp"
+            android:fontFamily="sans-serif-medium"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:text="@string/conferir_subtitle"
+            android:textColor="@color/muted" android:textSize="15sp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp"
+            android:layout_marginTop="16dp">
+            <TextView android:id="@+id/tvResumoVeiculo" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="@color/ink" android:textSize="18sp" android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/tvResumoPeriodo" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:textColor="@color/muted" android:textSize="14sp"/>
+            <TextView android:id="@+id/tvResumoDias" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:textColor="@color/muted" android:textSize="14sp"/>
+            <TextView android:id="@+id/tvResumoTotal" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:textColor="@color/blue" android:textSize="22sp"
+                android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+
+        <TextView style="@style/FormLabel" android:layout_marginTop="24dp" android:text="@string/label_local_retirada"/>
+        <Spinner android:id="@+id/spLocalRetirada" android:layout_width="match_parent" android:layout_height="54dp"
+            android:background="@drawable/bg_field" android:paddingStart="16dp" android:paddingEnd="16dp"/>
+        <TextView style="@style/FormLabel" android:text="@string/label_local_devolucao"/>
+        <Spinner android:id="@+id/spLocalDevolucao" android:layout_width="match_parent" android:layout_height="54dp"
+            android:background="@drawable/bg_field" android:paddingStart="16dp" android:paddingEnd="16dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:text="@string/section_condutor"
+            android:textColor="@color/ink" android:textSize="18sp" android:fontFamily="sans-serif-medium"/>
+
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etNome" android:text="@string/name"/>
+        <EditText android:id="@+id/etNome" style="@style/FormField" android:hint="@string/name_hint"
+            android:inputType="textPersonName|textCapWords"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etCpf" android:text="@string/cpf"/>
+        <EditText android:id="@+id/etCpf" style="@style/FormField" android:hint="@string/cpf_hint"
+            android:inputType="number" android:maxLength="11"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etNascimento" android:text="@string/label_nascimento"/>
+        <EditText android:id="@+id/etNascimento" style="@style/FormField" android:hint="@string/date_hint"
+            android:focusable="false" android:cursorVisible="false" android:longClickable="false"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etTelefone" android:text="@string/phone"/>
+        <EditText android:id="@+id/etTelefone" style="@style/FormField" android:hint="@string/phone_hint"
+            android:inputType="phone"/>
+        <TextView style="@style/FormLabel" android:text="@string/label_cnh_categoria"/>
+        <Spinner android:id="@+id/spCategoriaCnh" android:layout_width="match_parent" android:layout_height="54dp"
+            android:background="@drawable/bg_field" android:paddingStart="16dp" android:paddingEnd="16dp"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etCnhNumero" android:text="@string/label_cnh_numero"/>
+        <EditText android:id="@+id/etCnhNumero" style="@style/FormField" android:hint="@string/cnh_hint"
+            android:inputType="number" android:maxLength="11"/>
+        <TextView style="@style/FormLabel" android:labelFor="@+id/etValidadeCnh" android:text="@string/label_cnh_validade"/>
+        <EditText android:id="@+id/etValidadeCnh" style="@style/FormField" android:hint="@string/date_hint"
+            android:focusable="false" android:cursorVisible="false" android:longClickable="false"/>
+
+        <TextView android:id="@+id/tvAviso" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textColor="@color/error" android:textSize="14sp"/>
+        <Button android:id="@+id/btnContinuar" style="@style/PrimaryButton" android:text="@string/btn_continuar"/>
+        <Button android:id="@+id/btnVoltar" style="@style/LinkButton" android:text="@string/back"/>
+    </LinearLayout>
+</ScrollView>

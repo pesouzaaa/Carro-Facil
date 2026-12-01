@@ -1,0 +1,12 @@
+<resources>
+    <color name="navy">#10243A</color>
+    <color name="blue">#1459C4</color>
+    <color name="blue_pressed">#10499F</color>
+    <color name="sky">#78CFFF</color>
+    <color name="ink">#15283C</color>
+    <color name="muted">#536477</color>
+    <color name="background">#F5F7FA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="outline">#CCD6E2</color>
+    <color name="error">#B3261E</color>
+</resources>

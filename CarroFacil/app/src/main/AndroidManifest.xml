@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_carrofacil"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.CarroFacil"
+        android:supportsRtl="true">
+        <activity android:name=".AdminActivity" android:exported="false" />
+        <activity android:name=".PesquisaActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ConferirAluguelActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".PagamentoActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".CadastroActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".LoginActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".SplashActivity" android:exported="true" android:theme="@style/Theme.CarroFacil.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

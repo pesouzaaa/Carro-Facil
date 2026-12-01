@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <LinearLayout android:id="@+id/layoutPagamento" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/title_pagamento" android:textColor="@color/ink" android:textSize="24sp"
+                android:fontFamily="sans-serif-medium"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp"
+                android:layout_marginTop="16dp">
+                <TextView android:id="@+id/tvResumo" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/muted" android:textSize="14sp"/>
+                <TextView android:id="@+id/tvTotal" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:textColor="@color/blue" android:textSize="26sp"
+                    android:fontFamily="sans-serif-medium"/>
+            </LinearLayout>
+
+            <TextView style="@style/FormLabel" android:layout_marginTop="24dp" android:text="@string/label_metodo"/>
+            <RadioGroup android:id="@+id/rgMetodo" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <RadioButton android:id="@+id/rbCredito" android:layout_width="match_parent" android:layout_height="48dp"
+                    android:checked="true" android:text="@string/method_credito" android:textColor="@color/ink" android:textSize="16sp"/>
+                <RadioButton android:id="@+id/rbDebito" android:layout_width="match_parent" android:layout_height="48dp"
+                    android:text="@string/method_debito" android:textColor="@color/ink" android:textSize="16sp"/>
+                <RadioButton android:id="@+id/rbPix" android:layout_width="match_parent" android:layout_height="48dp"
+                    android:text="@string/method_pix" android:textColor="@color/ink" android:textSize="16sp"/>
+            </RadioGroup>
+            <TextView android:id="@+id/tvPixInfo" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:text="@string/pix_info" android:textColor="@color/muted"
+                android:textSize="14sp" android:visibility="gone"/>
+
+            <LinearLayout android:id="@+id/layoutCartao" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView style="@style/FormLabel" android:labelFor="@+id/etTitular" android:text="@string/label_titular"/>
+                <EditText android:id="@+id/etTitular" style="@style/FormField" android:hint="@string/name_hint"
+                    android:inputType="textPersonName|textCapWords"/>
+                <TextView style="@style/FormLabel" android:labelFor="@+id/etNumeroCartao" android:text="@string/label_numero_cartao"/>
+                <EditText android:id="@+id/etNumeroCartao" style="@style/FormField" android:hint="@string/card_hint"
+                    android:inputType="number" android:maxLength="19"/>
+                <TextView style="@style/FormLabel" android:labelFor="@+id/etValidade" android:text="@string/label_validade"/>
+                <EditText android:id="@+id/etValidade" style="@style/FormField" android:hint="@string/validade_hint"
+                    android:inputType="number" android:maxLength="5"/>
+                <TextView style="@style/FormLabel" android:labelFor="@+id/etCvv" android:text="@string/label_cvv"/>
+                <EditText android:id="@+id/etCvv" style="@style/FormField" android:hint="@string/cvv_hint"
+                    android:inputType="numberPassword" android:maxLength="4"/>
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="@string/payment_security"
+                android:textColor="@color/muted" android:textSize="13sp"/>
+            <TextView android:id="@+id/tvAviso" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:textColor="@color/error" android:textSize="14sp"/>
+            <ProgressBar android:id="@+id/progress" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal" android:layout_marginTop="12dp"
+                android:indeterminateTint="@color/blue" android:visibility="gone"/>
+            <Button android:id="@+id/btnPagar" style="@style/PrimaryButton" android:text="@string/btn_pagar"/>
+            <Button android:id="@+id/btnCancelar" style="@style/LinkButton" android:text="@string/back"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/layoutSucesso" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:visibility="gone">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/success_title" android:textColor="@color/blue" android:textSize="24sp"
+                android:fontFamily="sans-serif-medium"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp"
+                android:layout_marginTop="16dp">
+                <TextView android:id="@+id/tvCodigo" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/ink" android:textSize="16sp" android:fontFamily="sans-serif-medium"/>
+                <TextView android:id="@+id/tvFatura" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp" android:textColor="@color/muted" android:textSize="14sp"/>
+                <TextView android:id="@+id/tvResumoFinal" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:textColor="@color/ink" android:textSize="14sp"/>
+            </LinearLayout>
+            <Button android:id="@+id/btnConcluir" style="@style/PrimaryButton" android:text="@string/btn_concluir"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
